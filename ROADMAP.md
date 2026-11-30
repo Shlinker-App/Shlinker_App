@@ -23,7 +23,7 @@ redirect rules, and the share sheet. See the [changelog](CHANGELOG.md) for detai
 - [x] DEVS builds use the app tag `shlinker-devs` by default
 - [x] **About** at the end of the menu: version, links to the source code and issues on Forgejo, license,
   and a warning in DEVS builds
-- [ ] Complete the 0.3.2 device checks in the [test log](TESTING.md)
+- [x] Complete the 0.3.2 device checks in the [test log](TESTING.md)
 
 ### App start and Shlink list
 
@@ -37,10 +37,36 @@ redirect rules, and the share sheet. See the [changelog](CHANGELOG.md) for detai
 
 ## 0.3.x refinements and tests
 
-The 0.3 series refines and tests the current feature set.
+The 0.3.x series refines and tests the current feature set.
 
 - [ ] In-app update checks, toggleable in Settings, with per-build-tree checks and info about disabling them if installed via an app store (F-Droid, Obtainium, Accrescent)
 - [ ] Add Tags option during creating Shlinks
+- [ ] Per Server Redirect Rules like PWA Original Shlink
+- [ ] Advanced Mode in Settings toggle able
+## Creating Shlinks
+    - [ ] Valid since / until
+    - [ ] Max Visits
+    - [ ] tags
+    - [ ] Crawlable
+    - [ ] Forward Query params
+    - [ ] Domains
+- [ ] List Shlinks
+## Filters
+    - [ ] All Short Urls
+    - [ ] Datebbased: Today, Yesterdaym Last 7, 30,90,180,365 days
+    - [ ] With tag -> Searchbox and selectable - toggle: All/Any
+    - [ ] Without tags -> --"--
+    - [ ] Created at; Short URL; Long URL; Title, Visits <- ASC
+    - [ ] All domains: Selsctable Domains for thsi API Key
+- [ ] Manage Tags
+- [ ] Per Tag: Color Palete; Edit: Color Palaete; Name; Compare Tags: 1/5 tags-> Compare Button -> Statistik View with per tag Graph, Legend wit tag - color; Visits sinde: today, Yesterday, Days 7, 30, 90, 180, 365; mGroup by: Month, Week, Day, Hour; Morer: Exclude Potential Bots           - [ ] Manage domains - Here per DOmain Setting, this are the domains withc are from theis spezific APIT Token/Key
+    - [ ] Visit Stats, Compare VCisits, Short Urls, Edit Redirecst
+    - [ ] Redirects: Base URL, Regular 404, Invalid Short URL
+    - [ ] Visits Stats: Last 30 days....; More: Exclude potential Bots; Compare with previous period
+    - [ ] Graph Views: By time; By Context; by location; List
+    
+    
+
 
 ### Redirect rules
 
